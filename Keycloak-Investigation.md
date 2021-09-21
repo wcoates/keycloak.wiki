@@ -44,9 +44,8 @@ This investigation is based on Keycloak. An updated framework (Keycloak.X - Quar
 -  Re-logging in requires revoking the user session and opening a new  incognito browser.
 
 ## User Storage SPI (reading users from external data sources)
-### Provider Capabilities
-- For Keycloak to use a custom user storage SPI you must implement the applicable interfaces [Full list](https://wjw465150.gitbooks.io/keycloak-documentation/content/server_development/topics/user-storage/provider-capability-interfaces.html)
-- POC demonstrating User Lookup from external config file:
+- For Keycloak to use a custom user storage SPI you must implement applicable interfaces [Full list](https://wjw465150.gitbooks.io/keycloak-documentation/content/server_development/topics/user-storage/provider-capability-interfaces.html)
+- Creating and packaging a custom User Storage SPI:
    - Create custom User Storage Provider - implementing interfaces:
        - UserLookupProvider (must implement to perform lookup) 
        - UserQueryProvider (to see users in the Keycloak Admin console)
